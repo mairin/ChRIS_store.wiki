@@ -1,0 +1,1 @@
+https://fedoramagazine.org/docker-and-fedora-32/
