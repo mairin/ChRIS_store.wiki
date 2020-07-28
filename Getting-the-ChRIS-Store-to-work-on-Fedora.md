@@ -16,11 +16,9 @@ The docker-compose_dev.yml file in the ChRIS_store repo needs to be modified to 
 
 You must change the following 3 lines by appending a ":z" to their end:
 
-`Line 17:      - ./store_backend:/home/localuser/store_backend:z`
-
-`Line 30:      - chris_store_dev_db_data:/var/lib/mysql:z`
-
-`Line 44:      - swift_storage_dev:/srv:z`
+* Line 17: `- ./store_backend:/home/localuser/store_backend:z`
+* Line 30: `- chris_store_dev_db_data:/var/lib/mysql:z`
+* Line 44: `- swift_storage_dev:/srv:z`
 
 # Step 3: 
 ## Begin following the simplified setup instructions to set up the backend
