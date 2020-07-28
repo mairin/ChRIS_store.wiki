@@ -5,7 +5,7 @@ These instructions have been tested on Fedora 31, and should also work on Fedora
 
 Docker doesn't support SELinux OOTB, and there are also changes in how Fedora 32 works with respect to CGroups and a change to NFTables for the firewall. So before you complete the setup instructions for the ChRIS store, you'll want to complete the steps outlined in this Fedora magazine article:
 
-### HOWTO: [Docker and Fedora 32](https://fedoramagazine.org/docker-and-fedora-32/)
+### [HOWTO: Docker and Fedora 32](https://fedoramagazine.org/docker-and-fedora-32/)
 
 # Step 2: 
 ## Modify the dev docker-compose yml to be SELinux-compatible
